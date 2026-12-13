@@ -1,6 +1,6 @@
 ## Hi 👋, I'm Justhiro55
 
-Software Engineer at Rakuten Group, Inc
+Software Engineer based in Tokyo
 
 **Education**  
 M.S. in Information Science — Future University Hakodate / 42Tokyo ('23.5~)
